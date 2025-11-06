@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+.userList{
+    display: flex;
+    list-style-type: none;
+    border: 1px solid blueviolet;
+    margin: 0 10px;
+    padding: 10px;
+    justify-content: space-around;
+}
+
+.nav-list{
+    display: flex;
+    width: 100%;
+    background-color: aquamarine;
+    padding: 10px;
+    justify-content: space-around;
+    list-style: none;
+  
+}
+.nav-list a{
+  color: black;
+  text-decoration: none;
+  background-color: aqua;
+  padding: 4px;
+  border-radius: 10px;
+}

@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "name": "Asutosh",
+      "age": "22",
+      "email": "asutosh@gmail.com",
+      "id": "1"
+    },
+    {
+      "name": "Anjali",
+      "age": 21,
+      "id": "2",
+      "email": "anjali@gmail.com"
+    },
+    {
+      "name": "AsuAnjali",
+      "age": 22,
+      "id": "3",
+      "email": "asuanjali@gmail.com"
+    },
+    {
+      "id": "e01f",
+      "name": "yaser",
+      "email": "yaser268@gmail.com",
+      "age": 21
+    }
+  ]
+}
